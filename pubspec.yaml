@@ -1,0 +1,39 @@
+name: teleprompter_camera_app
+description: Aplicativo Flutter de câmera com teleprompter usando Clean Architecture e Riverpod.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Câmera e vídeo
+  camera: ^0.11.4
+  video_player: ^2.11.0
+
+  # Permissões
+  permission_handler: ^12.0.1
+
+  # Sistema de arquivos
+  path_provider: ^2.1.5
+
+  # Salvar na galeria
+  gallery_saver_plus: ^3.2.9
+
+  # Gerenciamento de estado
+  flutter_riverpod: ^3.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
